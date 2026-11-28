@@ -652,6 +652,24 @@
       },
       "image": "https://yt3.googleusercontent.com/ytc/AIdro_kUkL-a59qSwEq6Dc-Il979Khwahh1_URZsficN8tYV=s160-c-k-c0x00ffffff-no-rj",
       "action": "content:https://raw.githubusercontent.com/wals09/prog/main/avtoradio/translation.json"
+    },
+    {
+      "title": "KinoPub MSX (GitHub)",
+      "titleFooter": "Каталог KinoPub, osmaevrsh",
+      "icon": "msx-white-soft:movie",
+      "action": "menu:request:interaction:init@https://osmaevrsh.github.io/msx/app/index.html"
+    },
+    {
+      "title": "Радио онлайн",
+      "titleFooter": "Станции, ofmjo",
+      "icon": "msx-white-soft:radio",
+      "action": "link:https://ofmjo.github.io/msx/apps/radio/index.html"
+    },
+    {
+      "title": "Мини-игры",
+      "titleFooter": "ofmjo",
+      "icon": "msx-white-soft:videogame-asset",
+      "action": "link:https://ofmjo.github.io/msx/game/index.html"
     }
   ]
 }
