@@ -39,7 +39,7 @@
         }
       },
       "image": "http://skmate.uz/icon.png",
-      "action": "link:http://skmate.uz/"
+      "action": "link:http://skmate.uz/?msx=1"
     },
     {
       "focus": true,

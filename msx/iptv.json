@@ -71,7 +71,7 @@
       "titleHeader": "",
       "description": "{col:white}SkMate IPTV{col} {br}IPTV плеер для телевизора: каналы из вашего плейлиста, программа передач, архив, избранное. Работает с m3u, m3u8, Xtream и Stalker.",
       "image": "http://skmate.uz/icon.png",
-      "action": "link:http://skmate.uz/"
+      "action": "link:http://skmate.uz/?msx=1"
     },
     {
       "titleHeader": "",
