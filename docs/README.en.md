@@ -133,6 +133,20 @@ All releases and SHA-256 checksums: [Releases](https://github.com/swensi17/skmat
 
 An update installs over the previous version; playlists and settings are kept.
 
+## Updates
+
+From version 2.7.1 the app on LG and Samsung updates itself:
+
+- at start the latest checked version opens at once, no network needed;
+- in the background the app looks for a newer version, downloads it and checks it: the author's signature, the size and the SHA-256 of every file;
+- the new version starts at the next launch, never while you watch; "Updated to X.Y.Z" shows once;
+- if a new version fails to start, the app goes back to the last working one by itself;
+- at most two versions are kept on the TV; playlists, favourites and settings stay.
+
+**On version 2.7.0 or older**, install 2.7.1 once by hand, as at first install ([Samsung](install-samsung.md), [LG](install-lg.md)): over the old one, your data stays. After that, updates come by themselves.
+
+On LG, Developer Mode still has to be extended with EXTEND every 1000 hours: that is the mode's term, not an app update.
+
 ## Telegram
 
 <p align="center">
@@ -152,6 +166,8 @@ An update installs over the previous version; playlists and settings are kept.
 **Why is it not in the Samsung store?** The Samsung store publishes third-party apps without a partner agreement only in the US. So on Samsung and LG the app is installed through the TV's developer mode, once.
 
 **Which Samsung TVs work?** Tizen 4.0 or later, that is 2018 models and newer. Details in the [guide](install-samsung.md).
+
+**And Samsung 2016–2017 (Tizen 2.4 and 3.0)?** Not supported. The app needs the browser of 2018 TVs and newer (Tizen 4.0+): the built-in browser of Tizen 2.4 and 3.0 is too old for the player's code, so it would not work reliably.
 
 **Anything to do on LG after installing?** LG Developer Mode lasts 1000 hours. Extend it with the EXTEND button in the Developer Mode app, or the TV removes developer apps. [Guide](install-lg.md).
 
