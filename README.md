@@ -54,6 +54,7 @@ M3U и Xtream Codes, телегид (EPG), архив передач, профи
 | Samsung Smart TV | Tizen 4.0 и новее (модели с 2018 года) | `SkMate-IPTV-tizen.wgt` | через TizenBrew, около 10 минут один раз |
 | LG Smart TV | webOS 4.0 и новее | `SkMate-IPTV-webos.ipk` | через режим разработчика и webOS Dev Manager, около 15 минут |
 | Android TV, Google TV, Fire TV | Android 8.0 и новее | `SkMate-IPTV.apk` | файлом, как обычное приложение |
+| Любой ТВ с Media Station X (бета) | приложение MSX из магазина ТВ | ничего ставить не нужно | в MSX указать адрес `skmate.uz`, [как это сделать](https://github.com/swensi17/skmate-iptv/blob/main/docs/msx/README.md) |
 
 ## Возможности
 

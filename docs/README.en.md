@@ -54,6 +54,7 @@ All releases and SHA-256 checksums: [Releases](https://github.com/swensi17/skmat
 | Samsung Smart TV | Tizen 4.0 or later (2018 models and newer) | `SkMate-IPTV-tizen.wgt` | with TizenBrew, about 10 minutes, once |
 | LG Smart TV | webOS 4.0 or later | `SkMate-IPTV-webos.ipk` | with Developer Mode and webOS Dev Manager, about 15 minutes |
 | Android TV, Google TV, Fire TV | Android 8.0 or later | `SkMate-IPTV.apk` | as an ordinary app |
+| Any TV with Media Station X (beta) | the MSX app from the TV's store | nothing to install | set the address `skmate.uz` in MSX, [how](https://github.com/swensi17/skmate-iptv/blob/main/docs/msx/README.md) |
 
 ## Features
 
