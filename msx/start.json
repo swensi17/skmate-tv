@@ -1,6 +1,6 @@
 {
   "name": "SkMate IPTV",
-  "version": "2.7.4",
+  "version": "2.7.5",
   "parameter": "menu:http://skmate.uz/msx/menu.json",
   "launcher": {
     "icon": "live-tv",
