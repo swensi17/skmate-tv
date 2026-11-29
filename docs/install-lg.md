@@ -50,6 +50,16 @@ SkMate для LG ставится файлом `.ipk` через режим ра
 - Если срок уже кончился, включите режим разработчика заново и поставьте SkMate ещё раз.
 - С одного аккаунта разработчика режим работает только на одном телевизоре.
 
+## Телевизор с рутом: через Homebrew Channel
+
+Если на телевизоре есть **Homebrew Channel** (рут), режим разработчика и Dev Manager не нужны, а приложение не пропадёт через 1000 часов:
+
+1. Откройте **Homebrew Channel** → **Settings** → **Add repository**.
+2. Введите адрес `https://skmate.uz/webosbrew/api/apps.json` и сохраните.
+3. На главной Homebrew Channel найдите **SkMate IPTV** и нажмите **Install**.
+
+Так же ставится и новая версия. Ошибка `Unknown method "install" for category "/dev"` в Dev Manager значит, что режим разработчика выключен или его срок кончился: на телевизоре с рутом ставьте через Homebrew Channel.
+
 ## Обновление
 
 С версии 2.7.1 приложение обновляется само: новая версия скачивается в фоне, проверяется и включается при следующем запуске (раздел «Обновления» в README). Чтобы поставить версию вручную, скачайте новый `SkMate-IPTV-webos.ipk` и поставьте его так же, как в шаге 4.
@@ -58,6 +68,7 @@ SkMate для LG ставится файлом `.ipk` через режим ра
 
 - **Dev Manager не находит телевизор**: телевизор и компьютер должны быть в одной сети; после перезагрузки телевизора снова включите **Key Server** в Developer Mode. IP телевизора может смениться: лучше закрепить его в настройках роутера.
 - **SkMate пропал с телевизора**: кончился срок режима разработчика, см. выше.
+- **`Unknown method "install" for category "/dev"`**: режим разработчика выключен или кончился. Включите его заново в Developer Mode, а на телевизоре с рутом ставьте через Homebrew Channel (см. выше).
 - **Установка зависает или не проходит** (чаще на новых прошивках и на телевизорах с Homebrew Channel): сначала откройте на телевизоре приложение **Developer Mode** или **Homebrew Channel** и оставьте его на экране, потом ставьте `.ipk` с компьютера или телефона. Если не прошло с первого раза, повторите. Данные и настройки SkMate при установке поверх сохраняются.
 
 ---
@@ -71,6 +82,8 @@ SkMate для LG ставится файлом `.ipk` через режим ра
 Install the `.ipk` file through LG Developer Mode and the free **webOS Dev Manager**. The app is not in the LG Content Store. The LG build uses the same code as the Samsung build but has not been tested on an LG TV yet.
 
 Supported: webOS 4.0 and newer (2018+ models), not tested. webOS 1–3: the same package starts a light version by itself, little tested.
+
+Rooted TV with Homebrew Channel: no Developer Mode needed. In Homebrew Channel open Settings › Add repository, enter `https://skmate.uz/webosbrew/api/apps.json`, then install SkMate IPTV from the list. The Dev Manager error `Unknown method "install" for category "/dev"` means Developer Mode is off or expired.
 
 1. Create or sign in to an LG account at https://webostv.developer.lge.com.
 2. On the TV: install **Developer Mode** from the LG Content Store, sign in, turn on **Dev Mode Status** (the TV restarts), then turn on **Key Server**.
