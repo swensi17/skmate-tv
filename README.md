@@ -32,11 +32,11 @@ M3U и Xtream Codes, телегид (EPG), архив передач, профи
   <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/swensi17/skmate-tv/releases/latest/download/SkMate-IPTV-tizen.wgt"><img alt="Скачать для Samsung" src="docs/brand/telegram/button-samsung.svg" width="170"></a><br>
-      <sub>Samsung, Tizen 4.0 и новее<br><code>.wgt</code> · <a href="docs/install-samsung.md">установка</a></sub>
+      <sub>Samsung, Tizen 2.4 и новее<br><code>.wgt</code> · <a href="docs/install-samsung.md">установка</a></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/swensi17/skmate-tv/releases/latest/download/SkMate-IPTV-webos.ipk"><img alt="Скачать для LG" src="docs/brand/telegram/button-lg.svg" width="170"></a><br>
-      <sub>LG, webOS 4.0 и новее<br><code>.ipk</code> · <a href="docs/install-lg.md">установка</a></sub>
+      <sub>LG, webOS 1.0 и новее<br><code>.ipk</code> · <a href="docs/install-lg.md">установка</a></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/swensi17/skmate-iptv/releases/latest/download/SkMate-IPTV.apk"><img alt="Скачать для Android TV" src="docs/brand/telegram/button-android.svg" width="170"></a><br>
@@ -51,8 +51,8 @@ M3U и Xtream Codes, телегид (EPG), архив передач, профи
 
 | Платформа | Версии | Файл | Как ставится |
 |:--|:--|:--|:--|
-| Samsung Smart TV | Tizen 4.0 и новее (модели с 2018 года) | `SkMate-IPTV-tizen.wgt` | через TizenBrew, около 10 минут один раз |
-| LG Smart TV | webOS 4.0 и новее | `SkMate-IPTV-webos.ipk` | через режим разработчика и webOS Dev Manager, около 15 минут |
+| Samsung Smart TV | Tizen 2.4 и новее (модели с 2016 года) | `SkMate-IPTV-tizen.wgt` | через TizenBrew, около 10 минут один раз |
+| LG Smart TV | все версии webOS | `SkMate-IPTV-webos.ipk` | через режим разработчика и webOS Dev Manager, около 15 минут |
 | Android TV, Google TV, Fire TV | Android 8.0 и новее | `SkMate-IPTV.apk` | файлом, как обычное приложение |
 | Любой ТВ с Media Station X (бета) | приложение MSX из магазина ТВ | ничего ставить не нужно | в MSX указать адрес `skmate.uz`, [как это сделать](https://github.com/swensi17/skmate-iptv/blob/main/docs/msx/README.md) |
 
@@ -166,9 +166,9 @@ M3U и Xtream Codes, телегид (EPG), архив передач, профи
 
 **Почему не в магазине Samsung?** Магазин Samsung выпускает приложения сторонних разработчиков без партнёрского договора только в США. Поэтому на Samsung и LG приложение ставится через режим разработчика телевизора, это делается один раз.
 
-**Какие телевизоры Samsung подходят?** Tizen 4.0 и новее, то есть модели с 2018 года. Подробно в [инструкции](docs/install-samsung.md).
+**Какие телевизоры Samsung подходят?** Tizen 2.4 и новее, то есть модели с 2016 года. Подробно в [инструкции](docs/install-samsung.md).
 
-**А Samsung 2016–2017 годов (Tizen 2.4 и 3.0)?** Не поддерживаются. Приложению нужен браузер телевизоров с 2018 года (Tizen 4.0 и новее): встроенный браузер Tizen 2.4 и 3.0 слишком старый для кода плеера, стабильной работы там не будет.
+**А Samsung 2016–2017 годов (Tizen 2.4 и 3.0) и LG с webOS 1–3?** Ставится тот же файл: на таком телевизоре приложение само включает облегчённую версию без тяжёлых эффектов и обновляется само, как на новых. На живых старых телевизорах это пока мало проверено, пишите, как работает.
 
 **Нужно ли что-то делать с LG после установки?** Режим разработчика LG действует 1000 часов. Продлите его кнопкой EXTEND в приложении Developer Mode, иначе телевизор удалит приложения разработчика. [Инструкция](docs/install-lg.md).
 

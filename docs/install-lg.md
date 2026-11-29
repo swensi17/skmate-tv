@@ -9,7 +9,7 @@ SkMate для LG ставится файлом `.ipk` через режим ра
 | Год | webOS | Работает |
 |---|---|---|
 | 2018 и новее | 4.0 и новее | должно работать (не проверено) |
-| 2017 и старше | 3.x и ниже | нет: браузер телевизора слишком старый |
+| 2017 и старше | 1.0–3.x | облегчённая версия включается сама (мало проверено) |
 
 Версия webOS: «Настройки» → «Поддержка» → «Информация о ТВ» (названия пунктов зависят от модели).
 
@@ -70,7 +70,7 @@ SkMate для LG ставится файлом `.ipk` через режим ра
 
 Install the `.ipk` file through LG Developer Mode and the free **webOS Dev Manager**. The app is not in the LG Content Store. The LG build uses the same code as the Samsung build but has not been tested on an LG TV yet.
 
-Supported: webOS 4.0 and newer (2018+ models), not tested. webOS 3.x and older: no.
+Supported: webOS 4.0 and newer (2018+ models), not tested. webOS 1–3: the same package starts a light version by itself, little tested.
 
 1. Create or sign in to an LG account at https://webostv.developer.lge.com.
 2. On the TV: install **Developer Mode** from the LG Content Store, sign in, turn on **Dev Mode Status** (the TV restarts), then turn on **Key Server**.

@@ -32,11 +32,11 @@ The same app as <a href="https://github.com/swensi17/skmate-iptv">SkMate for And
   <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/swensi17/skmate-tv/releases/latest/download/SkMate-IPTV-tizen.wgt"><img alt="Download for Samsung" src="brand/telegram/button-samsung.svg" width="170"></a><br>
-      <sub>Samsung, Tizen 4.0 or later<br><code>.wgt</code> · <a href="install-samsung.md">install</a></sub>
+      <sub>Samsung, Tizen 2.4 or later<br><code>.wgt</code> · <a href="install-samsung.md">install</a></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/swensi17/skmate-tv/releases/latest/download/SkMate-IPTV-webos.ipk"><img alt="Download for LG" src="brand/telegram/button-lg.svg" width="170"></a><br>
-      <sub>LG, webOS 4.0 or later<br><code>.ipk</code> · <a href="install-lg.md">install</a></sub>
+      <sub>LG, any webOS<br><code>.ipk</code> · <a href="install-lg.md">install</a></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/swensi17/skmate-iptv/releases/latest/download/SkMate-IPTV.apk"><img alt="Download for Android TV" src="brand/telegram/button-android.svg" width="170"></a><br>
@@ -51,8 +51,8 @@ All releases and SHA-256 checksums: [Releases](https://github.com/swensi17/skmat
 
 | Platform | Versions | File | How it is installed |
 |:--|:--|:--|:--|
-| Samsung Smart TV | Tizen 4.0 or later (2018 models and newer) | `SkMate-IPTV-tizen.wgt` | with TizenBrew, about 10 minutes, once |
-| LG Smart TV | webOS 4.0 or later | `SkMate-IPTV-webos.ipk` | with Developer Mode and webOS Dev Manager, about 15 minutes |
+| Samsung Smart TV | Tizen 2.4 or later (2016 models and newer) | `SkMate-IPTV-tizen.wgt` | with TizenBrew, about 10 minutes, once |
+| LG Smart TV | any webOS version | `SkMate-IPTV-webos.ipk` | with Developer Mode and webOS Dev Manager, about 15 minutes |
 | Android TV, Google TV, Fire TV | Android 8.0 or later | `SkMate-IPTV.apk` | as an ordinary app |
 | Any TV with Media Station X (beta) | the MSX app from the TV's store | nothing to install | set the address `skmate.uz` in MSX, [how](https://github.com/swensi17/skmate-iptv/blob/main/docs/msx/README.md) |
 
@@ -166,9 +166,9 @@ On LG, Developer Mode still has to be extended with EXTEND every 1000 hours: tha
 
 **Why is it not in the Samsung store?** The Samsung store publishes third-party apps without a partner agreement only in the US. So on Samsung and LG the app is installed through the TV's developer mode, once.
 
-**Which Samsung TVs work?** Tizen 4.0 or later, that is 2018 models and newer. Details in the [guide](install-samsung.md).
+**Which Samsung TVs work?** Tizen 2.4 or later, that is 2016 models and newer. Details in the [guide](install-samsung.md).
 
-**And Samsung 2016–2017 (Tizen 2.4 and 3.0)?** Not supported. The app needs the browser of 2018 TVs and newer (Tizen 4.0+): the built-in browser of Tizen 2.4 and 3.0 is too old for the player's code, so it would not work reliably.
+**And Samsung 2016–2017 (Tizen 2.4 and 3.0), LG with webOS 1–3?** The same file installs: on such a TV the app starts a light version without heavy effects by itself and updates itself like on newer TVs. Little tested on real old TVs yet, tell us how it works.
 
 **Anything to do on LG after installing?** LG Developer Mode lasts 1000 hours. Extend it with the EXTEND button in the Developer Mode app, or the TV removes developer apps. [Guide](install-lg.md).
 
