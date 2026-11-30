@@ -24,7 +24,21 @@ The same app as <a href="https://github.com/swensi17/skmate-iptv">SkMate for And
 
 <p align="center"><a href="../README.md">Русский</a> · <b>English</b></p>
 
-<p align="center"><img src="screenshots/live.jpg" alt="SkMate IPTV: channels screen" width="900"></p>
+<table align="center">
+  <tr><th>Black (OLED)</th><th>Dark</th><th>Light</th></tr>
+  <tr>
+    <td width="33%"><a href="screenshots/home-oled-guide.jpg"><img src="screenshots/home-oled-guide.jpg" alt="Channels with the programme, Black (OLED)"></a></td>
+    <td width="33%"><a href="screenshots/home-dark-guide.jpg"><img src="screenshots/home-dark-guide.jpg" alt="Channels with the programme, Dark"></a></td>
+    <td width="33%"><a href="screenshots/home-light-guide.jpg"><img src="screenshots/home-light-guide.jpg" alt="Channels with the programme, Light"></a></td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="screenshots/home-oled-plain.jpg"><img src="screenshots/home-oled-plain.jpg" alt="Channels without the programme, Black (OLED)"></a></td>
+    <td width="33%"><a href="screenshots/home-dark-plain.jpg"><img src="screenshots/home-dark-plain.jpg" alt="Channels without the programme, Dark"></a></td>
+    <td width="33%"><a href="screenshots/home-light-plain.jpg"><img src="screenshots/home-light-plain.jpg" alt="Channels without the programme, Light"></a></td>
+  </tr>
+</table>
+
+<p align="center"><sub>Top row with the programme column, bottom row without it</sub></p>
 
 ## Download
 

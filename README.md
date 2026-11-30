@@ -24,7 +24,21 @@ M3U и Xtream Codes, телегид (EPG), архив передач, профи
 
 <p align="center"><b>Русский</b> · <a href="docs/README.en.md">English</a></p>
 
-<p align="center"><img src="docs/screenshots/live.jpg" alt="SkMate IPTV: экран каналов" width="900"></p>
+<table align="center">
+  <tr><th>Чёрная (OLED)</th><th>Тёмная</th><th>Светлая</th></tr>
+  <tr>
+    <td width="33%"><a href="docs/screenshots/home-oled-guide.jpg"><img src="docs/screenshots/home-oled-guide.jpg" alt="Экран каналов с программой, Чёрная (OLED)"></a></td>
+    <td width="33%"><a href="docs/screenshots/home-dark-guide.jpg"><img src="docs/screenshots/home-dark-guide.jpg" alt="Экран каналов с программой, Тёмная"></a></td>
+    <td width="33%"><a href="docs/screenshots/home-light-guide.jpg"><img src="docs/screenshots/home-light-guide.jpg" alt="Экран каналов с программой, Светлая"></a></td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="docs/screenshots/home-oled-plain.jpg"><img src="docs/screenshots/home-oled-plain.jpg" alt="Экран каналов без программы, Чёрная (OLED)"></a></td>
+    <td width="33%"><a href="docs/screenshots/home-dark-plain.jpg"><img src="docs/screenshots/home-dark-plain.jpg" alt="Экран каналов без программы, Тёмная"></a></td>
+    <td width="33%"><a href="docs/screenshots/home-light-plain.jpg"><img src="docs/screenshots/home-light-plain.jpg" alt="Экран каналов без программы, Светлая"></a></td>
+  </tr>
+</table>
+
+<p align="center"><sub>Сверху с телепрограммой посередине, снизу без неё</sub></p>
 
 ## Скачать
 
