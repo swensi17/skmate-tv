@@ -9,7 +9,7 @@
   "rootRequired": false,
   "ipkUrl": "https://skmate.uz/webosbrew/SkMate-IPTV-webos-v2.8.2.ipk",
   "ipkHash": {
-    "sha256": "28b0bd932101c8ca63cde6bb0fc4b8a7e4d6f90c87053bb2a5441d1d2eae514b"
+    "sha256": "9b1d42ed58e36d4fa6d24117e50d770c55dca5977b70d1b22577457cd9f280fc"
   },
-  "ipkSize": 4788686
+  "ipkSize": 4788916
 }
