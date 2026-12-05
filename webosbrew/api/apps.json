@@ -15,18 +15,18 @@
       "manifestUrl": "https://skmate.uz/webosbrew/manifest.json",
       "manifest": {
         "id": "uz.skmate.iptv",
-        "version": "2.8.5",
+        "version": "2.8.6",
         "type": "web",
         "title": "SkMate IPTV",
         "appDescription": "IPTV player: M3U and Xtream playlists, TV guide, archive. Free, open-source, no ads.",
         "iconUri": "https://skmate.uz/webosbrew/icon.png",
         "sourceUrl": "https://github.com/swensi17/skmate-tv",
         "rootRequired": false,
-        "ipkUrl": "https://skmate.uz/webosbrew/SkMate-IPTV-webos-v2.8.5.ipk",
+        "ipkUrl": "https://skmate.uz/webosbrew/SkMate-IPTV-webos-v2.8.6.ipk",
         "ipkHash": {
-          "sha256": "9b1d42ed58e36d4fa6d24117e50d770c55dca5977b70d1b22577457cd9f280fc"
+          "sha256": "781f560e0b66a5bff512be51017eb5fdc92a94ddd9a0cb43dd3e207ce1bee7d5"
         },
-        "ipkSize": 4788916
+        "ipkSize": 4832980
       },
       "pool": "main",
       "category": "multimedia",
