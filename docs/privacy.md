@@ -46,7 +46,7 @@ Effective 26 November 2026. Applies to SkMate IPTV for Samsung (Tizen) and LG (w
 
 - No account. We do not collect or store your personal data on our servers. No ads, analytics or trackers.
 - Everything you enter (playlists, Xtream logins, PINs, favourites, settings) is stored **only on your TV** and is removed with the app.
-- The app connects only to: the playlist and stream servers **you** add; TV-guide sources (from your playlist and common public sources); IP-based city lookup (ipapi.co, ipwho.is, ip-api.com) and Open-Meteo for the weather on the home screen (your connection's IP address is seen by these services; the approximate city's coordinates go to Open-Meteo); The Movie Database for posters if you enable it with your own key; the secure-DNS provider you choose, if enabled; the author's server, if you choose the SkMate playlist.
+- The app connects only to: the playlist and stream servers **you** add; TV-guide sources (from your playlist and common public sources); IP-based city lookup (ipapi.co, ipwho.is, ip-api.com) and Open-Meteo for the weather on the home screen (your connection's IP address is seen by these services; the approximate city's coordinates go to Open-Meteo); The Movie Database for posters if you enable it with your own key; the secure-DNS provider you choose, if enabled.
 - These services have their own privacy policies. We send them nothing beyond the above.
 - Adult categories stay hidden until unlocked with a PIN.
 - Contact: Telegram [@swensi17](https://t.me/swensi17), GitHub [issues](https://github.com/swensi17/skmate-tv/issues).
