@@ -1,13 +1,13 @@
 #EXTM3U url-tvg="http://localhost:5173/zz.xml"
-#EXTINF:-1 tvg-id="c1" catchup="shift" catchup-days="3",Первый канал
+#EXTINF:-1 tvg-id="c1" catchup="shift" catchup-days="3",Мир сериала HD
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?c=1
-#EXTINF:-1 tvg-id="c2" catchup="shift" catchup-days="7",Спорт HD
+#EXTINF:-1 tvg-id="c2" catchup="shift" catchup-days="7",РЕН ТВ HD
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?c=2
-#EXTINF:-1 tvg-id="c3" catchup="shift" catchup-days="14",Кино
+#EXTINF:-1 tvg-id="c3" catchup="shift" catchup-days="14",ТВЦ HD
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?c=3
-#EXTINF:-1 tvg-id="c4",Новости 24
+#EXTINF:-1 tvg-id="c4",Пятый Канал
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?c=4
-#EXTINF:-1 tvg-id="c5" catchup="shift" catchup-days="3",Детский
+#EXTINF:-1 tvg-id="c5" catchup="shift" catchup-days="3",Домашний HD
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?c=5
-#EXTINF:-1 tvg-id="c6" catchup="shift" catchup-days="7",Музыка
+#EXTINF:-1 tvg-id="c6" catchup="shift" catchup-days="7",Звезда HD
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?c=6
