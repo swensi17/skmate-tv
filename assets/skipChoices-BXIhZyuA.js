@@ -1,0 +1,1 @@
+import{aB as a}from"./index-XGKM8qx9.js";function k(){const o=a(),s=n=>o[n];return[{v:"auto",name:s("skipAuto")},{v:"ads",name:s("skipAds")},{v:"intros",name:s("skipIntros")},{v:"ask",name:s("skipAsk")},{v:"off",name:s("skipOff"),note:s("skipFrom")}]}export{k as s};

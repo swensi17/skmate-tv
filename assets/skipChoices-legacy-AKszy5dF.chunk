@@ -1,0 +1,1 @@
+System.register(["./index-legacy-B7vXYAwd.js"],(function(s,e){"use strict";var n;return{setters:[s=>{n=s.aB}],execute:(function(){s("s",function(){const s=n(),e=e=>s[e];return[{v:"auto",name:e("skipAuto")},{v:"ads",name:e("skipAds")},{v:"intros",name:e("skipIntros")},{v:"ask",name:e("skipAsk")},{v:"off",name:e("skipOff"),note:e("skipFrom")}]})})}}));
